@@ -1,0 +1,6 @@
+name = "us-constitution"
+version = "0.1.0"
+defaultTargets = ["USConstitution"]
+
+[[lean_lib]]
+name = "USConstitution"
